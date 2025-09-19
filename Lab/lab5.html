@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration-From</title>
+    <link rel="stylesheet" href="lab5.css">
+</head>
+<body>
+    <form class="registration-form">
+        <h2>Personal Details</h2>
+        <div class="form-group">
+            <label>Name:</label>
+            <input type="text" name="name" required>
+        </div>
+        <div class="form-group">
+            <label>Password:</label>
+            <input type="password" name="password" required>
+        </div>
+        <div class="form-group">
+            <label>E-mail id:</label>
+            <input type="email" name="email" required>
+        </div>
+        <div class="form-group radio-group">
+            <label>Gender:</label>
+            <input type="radio" name="gender" value="male" required> Male
+            <input type="radio" name="gender" value="female"> Female
+            <input type="radio" name="gender" value="Other"> Other
+        </div>
+        <div class="form-group">
+            <label>Contact:</label>
+            <input type="Num" name="contact" required>
+        </div>
+        <h2>Educational Qualification</h2>
+        <div class="form-group">
+            <label>Degree:</label>
+            <select name="degree">
+                <option>-- Select Group --</option>
+                <option>B.Tech</option>
+                <option>B.Sc</option>
+                <option>B.Com</option>
+            </select>
+        </div>
+        <div class="form-group">
+            <label>Branch:</label>
+            <select name="course">
+                <option>-- Select Group --</option>
+                <option>Computer Science</option>
+                <option>Electrical</option>
+                <option>Mechanical</option>
+                <option>Physics</option>
+                <option>Chemistry</option>
+                <option>Biology</option>
+                <option>Bussiness</option>
+                <option>Finance</option>
+                <option>Accounts</option>
+            </select>
+        </div>
+        <div class="form-group checkbox-group">
+            <label>Hobbies:</label>
+            <input type="checkbox" name="hobbies" value="chess"> Playing chess
+            <input type="checkbox" name="hobbies" value="books"> Reading Books
+            <input type="checkbox" name="hobbies" value="cricket"> Playing Cricket
+            <input type="checkbox" name="hobbies" value="Driving"> Driving
+            
+
+        </div>
+        <h2>Address</h2>
+        <div class="form-group">
+            <textarea name="address" rows="4" cols="40" placeholder="Enter your address here"></textarea>
+        </div>
+        <div class="form-group">
+            <label>Attch Resume:</label>
+            <input type="file" name="resume">
+        </div>
+        <div class="form-group">
+            <button type="submit" class="submitBtn">SUBMIT</button>
+        </div>
+    </form>
+    
+</body>
+</html>

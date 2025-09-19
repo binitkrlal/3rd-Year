@@ -1,0 +1,21 @@
+article{
+    display: flex;
+    flex-direction:column;
+    border: 3px solid black;
+    /*horizontal changes*/    
+    justify-content: center;
+    justify-content: end;
+    justify-content: space-between;
+    justify-content: space-around;
+    justify-content: space-evenly;
+    /*vertical changes*/
+    align-items: center;
+
+}
+div{
+    height:50px;
+    width: 50px;
+    background-color: skyblue;
+    border: 2px solid aqua;
+
+}

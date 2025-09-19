@@ -1,0 +1,19 @@
+/*child combinator */
+section>div{
+    color:red
+}
+/*decendent combinator */
+article{
+    color:aqua
+}
+/*sibling combinator */
+section+div{
+    color:pink
+}
+/*general sibling combinator */
+section-div{
+    color:coral
+}
+
+
+
